@@ -90,6 +90,7 @@ Guardrails, prompt injection, hallucination detection and multi-turn dialogue.
 <!-- FEATURED-AUTO:START -->
 ### More GitHub Projects
 
+- [forge](https://github.com/QAPournima/forge) — FORGE | Open-source agentic engineering platform. From idea to production-ready software. · `Python`
 - [engineering system intelligence](https://github.com/QAPournima/engineering-system-intelligence) — Read a Git repository, draw its architecture, and check whether a running address answers. · `Python`
 - [OpenAI Test Case Generator](https://github.com/QAPournima/OpenAI_Test_Case_Generator) — This project is a Java-based automation tool that integrates with Jira and OpenAI to ge... · `Java`
 - [Zap RiskAnalysis AI ML](https://github.com/QAPournima/Zap-RiskAnalysis-AI-ML) — Risk Analysis Dashboard using AI and ML · `HTML`
